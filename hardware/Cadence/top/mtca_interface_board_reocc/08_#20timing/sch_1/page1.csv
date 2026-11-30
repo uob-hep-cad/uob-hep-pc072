@@ -2,15 +2,15 @@ FILE_TYPE = CONNECTIVITY;
 {Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024}
 "PAGE_NUMBER" = 1;
 0"NC";
-1"DFF_REF_CLK_P";
-2"DFF_REF_CLK_N";
+1"GND\g";
+2"GND\g";
 3"GND\g";
 4"P2V5\g";
 5"GND\g";
 6"GND\g";
 7"GND\g";
-8"GND\g";
-9"GND\g";
+8"DFF_REF_CLK_P";
+9"DFF_REF_CLK_N";
 10"DIRECT_US_DATA_2_N";
 11"P2V5\g";
 12"DATA_SELECT_P2V5";
@@ -178,7 +178,7 @@ $PN"2"86;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"SFP_DFF_AND_FANOUT";
-"HOTSPOT_0"7;
+"HOTSPOT_0"1;
 %"SY58608U"
 "1","(11050,-6750)","0","cninterface","I564";
 ;
@@ -202,7 +202,7 @@ ROOM"SFP_DFF_AND_FANOUT";
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"SFP_DFF_AND_FANOUT";
-"HOTSPOT_0"6;
+"HOTSPOT_0"2;
 %"r"
 "1","(10425,-6850)","3","discrete","I567";
 ;
@@ -280,7 +280,7 @@ ROOM"SFP_DFF_AND_FANOUT";
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"SFP_DFF_AND_FANOUT";
-"HOTSPOT_0"5;
+"HOTSPOT_0"3;
 %"r"
 "1","(10500,-7750)","3","discrete","I574";
 ;
@@ -361,7 +361,7 @@ VHDL_INIT"1"4;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"SFP_DFF_AND_FANOUT";
-"HOTSPOT_0"3;
+"HOTSPOT_0"5;
 %"MAX9381ESA"
 "1","(12075,-9500)","0","bris_cds_logic","I649";
 ;
@@ -376,7 +376,7 @@ $PN"?"4;
 "Q"
 $PN"?"67;
 "VEE"
-$PN"?"3;
+$PN"?"5;
 "CLK"
 $PN"?"49;
 "D"
@@ -758,7 +758,7 @@ SIZE"1"
 CDS_LIB"cnpassive"
 ROOM"SFP_DFF_AND_FANOUT";
 "A <SIZE-1..0>\NAC"
-$PN"#"7;
+$PN"#"1;
 "B <SIZE-1..0>\NAC"
 $PN"#"85;
 %"CAPCERSMDCL2"
@@ -772,7 +772,7 @@ CDS_LIB"cnpassive"
 SIZE"1"
 ROOM"SFP_DFF_AND_FANOUT";
 "A <SIZE-1..0>\NAC"
-$PN"#"6;
+$PN"#"2;
 "B <SIZE-1..0>\NAC"
 $PN"#"61;
 %"CAPCERSMDCL2"
@@ -786,7 +786,7 @@ CDS_LIB"cnpassive"
 PACK_TYPE"0402"
 ROOM"SFP_DFF_AND_FANOUT";
 "A <SIZE-1..0>\NAC"
-$PN"#"5;
+$PN"#"3;
 "B <SIZE-1..0>\NAC"
 $PN"#"56;
 %"CAPCERSMDCL2"
@@ -1010,7 +1010,7 @@ PACK_TYPE"0402"
 ROOM"SFP_DFF_AND_FANOUT";
 "A <SIZE-1..0>\NAC"
 XNET_PINS"1"
-$PN"#"1;
+$PN"#"8;
 "B <SIZE-1..0>\NAC"
 XNET_PINS"1"
 $PN"#"49;
@@ -1026,7 +1026,7 @@ PACK_TYPE"0402"
 ROOM"SFP_DFF_AND_FANOUT";
 "A <SIZE-1..0>\NAC"
 XNET_PINS"1"
-$PN"#"2;
+$PN"#"9;
 "B <SIZE-1..0>\NAC"
 XNET_PINS"1"
 $PN"#"50;
@@ -1207,7 +1207,7 @@ PACK_TYPE"SC70"
 CDS_LIB"cninterface";
 "VCCA"11;
 "VCCB"44;
-"GND"8;
+"GND"6;
 "DIR"11;
 "B"63;
 "A"12;
@@ -1324,7 +1324,7 @@ CDS_LIB"mtca_interface_board";
 ROOM"SFP_DFF_AND_FANOUT"
 HDL_POWER"GND"
 CDS_LIB"mtca_interface_board";
-"HOTSPOT_0"8;
+"HOTSPOT_0"6;
 %"gnd"
 "1","(14350,-8375)","0","mtca_interface_board","I824";
 ;
@@ -1477,12 +1477,12 @@ TC2"RTMPQ"
 CDS_LIB"cnpassive"
 PACK_TYPE"1/10W";
 "B <SIZE-1..0>\NAC"17;
-"A <SIZE-1..0>\NAC"9;
+"A <SIZE-1..0>\NAC"7;
 %"gnd"
 "1","(13500,-7050)","0","mtca_interface_board","I838";
 ;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"SFP_DFF_AND_FANOUT";
-"HOTSPOT_0"9;
+"HOTSPOT_0"7;
 END.

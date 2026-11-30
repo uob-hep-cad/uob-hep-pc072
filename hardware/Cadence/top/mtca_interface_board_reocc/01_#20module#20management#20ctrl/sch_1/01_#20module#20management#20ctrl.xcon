@@ -5,14 +5,14 @@
     <schemaVersion>17.4</schemaVersion>
     <creatorTool>nconcepthdl</creatorTool>
     <modifierTool>nconcepthdl</modifierTool>
-    <modificationTime>2026-10-07T13:30:22</modificationTime>
+    <modificationTime>2026-11-30T16:15:06</modificationTime>
     <savedLibrary>mtca_interface_board_reocc</savedLibrary>
   </header>
   <designs>
     <design schemaType="nameBased" name="01_ module management ctrl" view="sch_1">
       <lastids>
         <instanceid>66</instanceid>
-        <netid>108</netid>
+        <netid>109</netid>
         <insttermid>285</insttermid>
       </lastids>
       <cells>
@@ -990,8 +990,8 @@
           <name>unnamed_1_rsmd0603_i250_b</name>
         </net>
         <net>
-          <id>N108</id>
-          <name>unnamed_1_kingbrightkpa_i253_2</name>
+          <id>N109</id>
+          <name>unnamed_1_kingbrightkpa_i253_1</name>
         </net>
         <net>
           <id>N30</id>
@@ -2509,7 +2509,7 @@
               <msb>0</msb>
               <lsb>0</lsb>
               <connections>
-                <connection pinmsb="0" pinlsb="0" net="N108" />
+                <connection pinmsb="0" pinlsb="0" net="N109" />
               </connections>
             </pin>
           </pins>
@@ -2569,14 +2569,14 @@
               <id>M284</id>
               <termid>T177</termid>
               <connections>
-                <connection net="N34" />
+                <connection net="N109" />
               </connections>
             </pin>
             <pin>
               <id>M285</id>
               <termid>T178</termid>
               <connections>
-                <connection net="N108" />
+                <connection net="N34" />
               </connections>
             </pin>
           </pins>
@@ -2684,7 +2684,7 @@
               <net ref="unnamed_1_atmga128_i235_pe2"></net>
               <net ref="unnamed_1_inv1chod_171p_a"></net>
               <net ref="unnamed_1_inv1chod_171p_y"></net>
-              <net ref="unnamed_1_kingbrightkpa_i253_2"></net>
+              <net ref="unnamed_1_kingbrightkpa_i253_1"></net>
               <net ref="unnamed_1_rsmd0603_i242_a"></net>
               <net ref="unnamed_1_rsmd0603_i250_b"></net>
               <net ref="vp12"></net>

@@ -1,9 +1,9 @@
 FILE_TYPE=EXPANDEDPARTLIST;
-{ Packager-XL run on 04-Nov-2026 AT 10:44:03 }
+{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
 DIRECTIVES
  PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
  ROOT_DRAWING='TOP_MIB_V3';
- POST_TIME='04-Nov-2026 AT 10:44:03';
+ POST_TIME='30-Nov-2026 AT 16:17:45';
  SOURCE_TOOL='PACKAGER_XL';
 END_DIRECTIVES;
 
@@ -7084,7 +7084,7 @@ bright_kpa(chips)',
  DESIGNATORNAMEPROP='MMC',
  PHYS_PAGE='1',
  XY='(3150,-3875)',
- ROT='3',
+ ROT='7',
  VER='1',
  PACK_TYPE='SMD',
  LOCATION='DS2',
@@ -16540,26 +16540,26 @@ df',
  PRIM_FILE='./ocad_parts_lib/tps74618p/chips/chips.prt';
 
 PART_NAME
- U18 '24AA025E48T-I/SN-24AA025E48T-IB':
+ U18 '24AA256UID-I/SN-24AA256UID-I/SB':
  ROOM='EEPROM',
  REUSE_ID='5';
 
 SECTION_NUMBER 1
- '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_4P@MTCA_INTERFACE_BOARD_REOCC.05 TRENZ TE0712 FPGA MODULE(SCH_1):PAGE1_316P@OCAD_PARTS_LIB.24AA025E48T-I/SN(CHIPS)':
+ '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_4P@MTCA_INTERFACE_BOARD_REOCC.05 TRENZ TE0712 FPGA MODULE(SCH_1):PAGE1_316P@OCAD_PARTS_LIB.24AA256UID-I/SN(CHIPS)':
  C_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_4p@mtca_interface_b~
-oard_reocc.\05 trenz te0712 fpga module\(sch_1):page1_316p@ocad_parts_lib.\24aa0~
-25e48t-i/sn\(chips)',
+oard_reocc.\05 trenz te0712 fpga module\(sch_1):page1_316p@ocad_parts_lib.\24aa2~
+56uid-i/sn\(chips)',
  P_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_4p@mtca_interface_b~
-oard_reocc.\05 trenz te0712 fpga module\(sch_1):page1_316p@ocad_parts_lib.\24aa0~
-25e48t-i/sn\(chips)',
+oard_reocc.\05 trenz te0712 fpga module\(sch_1):page1_316p@ocad_parts_lib.\24aa2~
+56uid-i/sn\(chips)',
  PATH='316P',
  DRAWING='@MTCA_INTERFACE_BOARD_REOCC.05 TRENZ TE0712 FPGA MODULE(SCH_1):PAGE1',
- SOURCE_PACKAGE='24AA025E48T-I/SN',
+ SOURCE_PACKAGE='24AA256UID-I/SN',
  PSPICE='IC',
  PART_TYPE='Memory Devices',
- MPN='24AA025E48T-I/SN',
+ MPN='24AA256UID-I/SN',
  MANUFACTURER='Microchip Technology',
- DISTRIBUTOR_PARTNUMBER='24AA025E48T-I/SNTR-ND',
+ DISTRIBUTOR_PARTNUMBER='',
  DISTRIBUTOR='Digikey',
  DESCRIPTION='IC EEPROM 2K I2C 400KHZ 8SOIC',
  DESIGNATORNAMEPROP='TE0712',
@@ -16568,14 +16568,13 @@ oard_reocc.\05 trenz te0712 fpga module\(sch_1):page1_316p@ocad_parts_lib.\24aa0
  ROT='0',
  VER='1',
  JEDEC_TYPE='SOIC8',
- SEC='1',
  CDS_LIB='ocad_parts_lib',
- CDS_PART_NAME='24AA025E48T-I/SN-24AA025E48T-IB',
+ CDS_PART_NAME='24AA256UID-I/SN-24AA256UID-I/SB',
  REUSE_ID='5',
  ROOM='EEPROM',
- PART_NUMBER='24AA025E48T-I/SN',
- VALUE='24AA025E48T-I/SN',
- PRIM_FILE='./ocad_parts_lib/24aa025e48t#2di#2fsn/chips/chips.prt';
+ PART_NUMBER='24AA256UID-I/SN',
+ VALUE='24AA256UID-I/SN',
+ PRIM_FILE='./ocad_parts_lib/24aa256uid#2di#2fsn/chips/chips.prt';
 
 PART_NAME
  U25 'LM75A-LM75AIMME/NOPB,LM75A-LM7A':

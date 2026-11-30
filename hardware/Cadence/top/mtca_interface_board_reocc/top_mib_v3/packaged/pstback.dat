@@ -1,4 +1,4 @@
-{ Packager-XL run on 04-Nov-2026 AT 10:44:03 }
+{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
 FILE_TYPE = BACK_ANNOTATION;
 DRAWING = "@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_1p@mtca_interface_board_reocc.\02_ power\(sch_1):page1";
 BODY = "R","108P": LOCATION = "R85" #&CDS_LOCATION = "R85" #SEC = "1" #&SEC_TYPE = "" !CDS_SEC = "1";
@@ -1078,7 +1078,9 @@ BODY = "MT_HOLE","311P": LOCATION = "MH4" #&CDS_LOCATION = "MH4" #SEC = "1" #&SE
 BODY = "TVS_2X","314P": LOCATION = "D9" #&CDS_LOCATION = "D9" #SEC = "1" #&SEC_TYPE = "" !CDS_SEC = "1";
 "A":   PN = "2"  !CDS_PN = "2";
 "K":   PN = "1"  !CDS_PN = "1";
-BODY = "24AA025E48T-I/SN","316P": LOCATION = "U18" #&CDS_LOCATION = "U18" #SEC = "1" #&SEC_TYPE = "" !CDS_SEC = "1";
+BODY = "24AA256UID-I/SN","316P": LOCATION = "U18" #&CDS_LOCATION = "U18" &SEC = "1" #&CDS_SEC = "1",
+     #DESIGNATORNAMEPROP = "TE0712",
+     #REUSE_ID = "5";
 "A0":   PN = "1"  !CDS_PN = "1";
 "A1":   PN = "2"  !CDS_PN = "2";
 "A2":   PN = "3"  !CDS_PN = "3";

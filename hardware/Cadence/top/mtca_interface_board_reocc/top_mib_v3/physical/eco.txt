@@ -3,9 +3,65 @@
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
 |  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
-|                                                    Wed Nov  4 10:44:11 2026  |
+|                                                    Mon Nov 30 16:17:51 2026  |
 |------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  MP3V3        pins MOVED FROM this net (to net name listed on right)
+                                 DS2.1            167.72    5.10
+                                                 UNNAMED_1_KINGBRIGHTKPA_I253_1
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  UNNAMED_1_KINGBRIGHTKPA_I253_2 pins MOVED FROM this net (to net name listed on right)
+                                 DS2.2            167.72    2.70
+                                                                          MP3V3
+                                 R4.2             168.35    9.60
+                                                 UNNAMED_1_KINGBRIGHTKPA_I253_1
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
 |------------------------------------------------------------------------------|
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
+|                                                    Mon Nov 30 16:17:51 2026  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ 24AA256UID-I/SN-24AA256UID-I/SB
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
+|                                                    Mon Nov 30 16:17:51 2026  |
+|------------------------------------------------------------------------------|
+| COMPONENTS CHANGED from one device type to another in design                 |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        | new device type     |   x   |   y   |  old  device type  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ U18                 24AA256UID-I/SN-24AA256UID-I/SB   37.75   65.50 24AA025E48T-I/SN-24AA025E48T-IB
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
+|                                                    Mon Nov 30 16:17:51 2026  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ U18.4            37.75   65.50 DESCRIPTION    IC EEPROM 2K I2C 400KHZ 8SOIC
+ U18.4            37.75   65.50 PRIM_FILE      ./ocad_parts_lib/24aa256uid#2di#2fsn/chips/chips.prt
+ U18.4            37.75   65.50 ROOM           EEPROM
+ U18.4            37.75   65.50 XY             (8850,-4950)
+|------------------------------------------------------------------------------|
+|       Nets changed          :       3                                        |
+|       Comp definitions added:       1                                        |
+|       Components changed    :       1                                        |
+|       Slot property added   :       4                                        |
 |                                                                              |
-|   Total ECO changes reported:       0                                        |
+|   Total ECO changes reported:       9                                        |
 |------------------------------------------------------------------------------|

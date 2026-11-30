@@ -5,12 +5,12 @@ FILE_TYPE = CONNECTIVITY;
 1"GND";
 2"GND";
 3"GND";
-4"MP3V3\g";
-5"GND";
-6"VP12\g";
-7"BP<180..0>";
-8"BP.AMC_N-PS<1..0>";
-9"MP3V3_IN";
+4"BP<180..0>";
+5"BP.AMC_N-PS<1..0>";
+6"MP3V3\g";
+7"VP12\g";
+8"MP3V3_IN";
+9"GND";
 10"BP.FPGA_GBE_RXP";
 11"BP.FPGA_GBE_RXN";
 12"GND";
@@ -287,25 +287,25 @@ CDS_LIB"mtca_interface_board";
 ;
 HDL_POWER"GND"
 CDS_LIB"mtca_interface_board";
-"HOTSPOT_0"2;
+"HOTSPOT_0"9;
 %"gnd"
 "1","(4025,-925)","0","mtca_interface_board","14P";
 ;
 HDL_POWER"GND"
 CDS_LIB"mtca_interface_board";
-"HOTSPOT_0"3;
+"HOTSPOT_0"2;
 %"vcc_bar"
 "1","(875,-500)","0","mtca_interface_board","16P";
 ;
 HDL_POWER"MP3V3"
 CDS_LIB"mtca_interface_board";
-"HOTSPOT_0"4;
+"HOTSPOT_0"6;
 %"mt_hole"
 "1","(6925,-3225)","1","ocad_parts_lib","17P";
 ;
-BOM_IGNORE"TRUE"
-VALUE"Mt_Hole"
 $LOCATION"MH7"
+VALUE"Mt_Hole"
+BOM_IGNORE"TRUE"
 SEC"1"
 AVAILABILITY"21 days"
 PRICE"0.02"
@@ -322,13 +322,13 @@ JEDEC_TYPE"mounthole"
 CDS_LOCATION"MH7"
 CDS_LIB"ocad_parts_lib";
 "MH_SIG \B"
-$PN"1"2;
+$PN"1"9;
 %"mt_hole"
 "1","(6175,-3225)","1","ocad_parts_lib","18P";
 ;
-BOM_IGNORE"TRUE"
-VALUE"Mt_Hole"
 $LOCATION"MH8"
+VALUE"Mt_Hole"
+BOM_IGNORE"TRUE"
 SEC"1"
 AVAILABILITY"21 days"
 PRICE"0.02"
@@ -345,13 +345,13 @@ JEDEC_TYPE"mounthole"
 CDS_LOCATION"MH8"
 CDS_LIB"ocad_parts_lib";
 "MH_SIG \B"
-$PN"1"2;
+$PN"1"9;
 %"mch_connector1"
 "1","(2500,-2550)","0","ocad_parts_lib","19P";
 ;
-BOM_IGNORE"TRUE"
 VALUE"MCH_TG1-EDGE-170"
 $LOCATION"J7"
+BOM_IGNORE"TRUE"
 CDS_LIB"ocad_parts_lib"
 CDS_LOCATION"J7"
 JEDEC_TYPE"amc0_r2_bplus_pcb_edge"
@@ -493,7 +493,7 @@ $PN"2"13;
 "PS1#"
 $PN"3"255;
 "MP"
-$PN"4"9;
+$PN"4"8;
 "GA0"
 $PN"5"268;
 "RSVD0"
@@ -713,7 +713,7 @@ NAME"BP<180..0>"
 CDS_LIB"mtca_interface_board";
 "HOTSPOT_0"
 PIN_NAME"BP<180..0>"
-HDL_PORT"INOUT"7;
+HDL_PORT"INOUT"4;
 %"r"
 "1","(4075,-675)","0","discrete","20P";
 ;
@@ -736,13 +736,13 @@ CDS_LIB"discrete";
 "1"
 $PN"1"274;
 "2"
-$PN"2"3;
+$PN"2"2;
 %"mt_hole"
 "1","(4550,-3950)","1","ocad_parts_lib","21P";
 ;
-BOM_IGNORE"TRUE"
 $LOCATION"MH10"
 VALUE"Mt_Hole"
+BOM_IGNORE"TRUE"
 SEC"1"
 REUSE_ANNOTATE"TRUE"
 PART_NUMBER"Mt_Hole"
@@ -763,9 +763,8 @@ $PN"1"170;
 %"mt_hole"
 "1","(6425,-3225)","1","ocad_parts_lib","22P";
 ;
-BOM_IGNORE"TRUE"
 VALUE"Mt_Hole"
-$LOCATION"MH9"
+BOM_IGNORE"TRUE"
 SEC"1"
 AVAILABILITY"21 days"
 PRICE"0.02"
@@ -780,15 +779,16 @@ REUSE_ANNOTATE"TRUE"
 SOURCE_PACKAGE"Mt_Hole"
 JEDEC_TYPE"mounthole"
 CDS_LOCATION"MH9"
-CDS_LIB"ocad_parts_lib";
+CDS_LIB"ocad_parts_lib"
+$LOCATION"MH9";
 "MH_SIG \B"
-$PN"1"2;
+$PN"1"9;
 %"mt_hole"
 "1","(4950,-3950)","1","ocad_parts_lib","23P";
 ;
-BOM_IGNORE"TRUE"
 $LOCATION"MH5"
 VALUE"Mt_Hole"
+BOM_IGNORE"TRUE"
 SEC"1"
 AVAILABILITY"21 days"
 PRICE"0.02"
@@ -828,7 +828,7 @@ SEC"1";
 "1"
 $PN"1"256;
 "2"
-$PN"2"5;
+$PN"2"3;
 %"lshm-130-0xxx-l-dv-a-s"
 "1","(5100,-1200)","0","ocad_parts_lib","25P";
 ;
@@ -1000,8 +1000,8 @@ $PN"2"170;
 %"lshm-150-0xxx-l-dv-a-s"
 "1","(7575,-1425)","0","ocad_parts_lib","27P";
 ;
-VALUE"LSHM-150-03.0-L-DV-A-S-K-TR"
 $LOCATION"J9"
+VALUE"LSHM-150-03.0-L-DV-A-S-K-TR"
 SEC"1"
 PART_NUMBER"LSHM-150-03.0-L-DV-A-S-K-TR"
 PART_TYPE"Header"
@@ -1225,9 +1225,9 @@ $PN"100"15;
 %"mt_hole"
 "1","(6675,-3225)","1","ocad_parts_lib","28P";
 ;
-BOM_IGNORE"TRUE"
 VALUE"Mt_Hole"
 $LOCATION"MH6"
+BOM_IGNORE"TRUE"
 SEC"1"
 AVAILABILITY"21 days"
 PRICE"0.02"
@@ -1244,13 +1244,13 @@ JEDEC_TYPE"mounthole"
 CDS_LOCATION"MH6"
 CDS_LIB"ocad_parts_lib";
 "MH_SIG \B"
-$PN"1"2;
+$PN"1"9;
 %"gnd"
 "1","(3675,-4175)","0","mtca_interface_board","2P";
 ;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND";
-"HOTSPOT_0"5;
+"HOTSPOT_0"3;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3250)","0","default","I29";
 ;
@@ -1258,8 +1258,8 @@ HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
-BN"1..0"8;
-"BUNDLE \NWC \NAC"7;
+BN"1..0"5;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3200)","0","default","I30";
 ;
@@ -1268,7 +1268,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"4..2"175;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3150)","0","default","I31";
 ;
@@ -1277,7 +1277,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"16..5"168;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3100)","0","default","I32";
 ;
@@ -1286,7 +1286,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"28..17"167;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3050)","0","default","I33";
 ;
@@ -1295,7 +1295,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"40..29"166;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-3000)","0","default","I34";
 ;
@@ -1304,7 +1304,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"52..41"165;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-2950)","0","default","I35";
 ;
@@ -1313,7 +1313,7 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"64..53"176;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUSWIDE_TOP_LEFT_RIP"
 "1","(5025,-2900)","0","default","I36";
 ;
@@ -1322,14 +1322,14 @@ BODY_TYPE"PLUMBING"
 CDS_LIB"default";
 "WIRE \NWC \NAC"
 BN"76..65"160;
-"BUNDLE \NWC \NAC"7;
+"BUNDLE \NWC \NAC"4;
 %"BUS_TOP_LEFT_RIP"
 "1","(5025,-2850)","0","default","I37";
 ;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"77"164;
 %"BUS_TOP_LEFT_RIP"
@@ -1338,7 +1338,7 @@ BN"77"164;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"78"163;
 %"BUS_TOP_LEFT_RIP"
@@ -1347,7 +1347,7 @@ BN"78"163;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"79"162;
 %"BUS_TOP_LEFT_RIP"
@@ -1356,7 +1356,7 @@ BN"79"162;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"80"182;
 %"BUS_TOP_LEFT_RIP"
@@ -1365,7 +1365,7 @@ BN"80"182;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"81"183;
 %"BUS_TOP_LEFT_RIP"
@@ -1374,7 +1374,7 @@ BN"81"183;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"82"184;
 %"BUS_TOP_LEFT_RIP"
@@ -1383,7 +1383,7 @@ BN"82"184;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"83"185;
 %"BUS_TOP_LEFT_RIP"
@@ -1392,7 +1392,7 @@ BN"83"185;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"84"186;
 %"BUS_TOP_LEFT_RIP"
@@ -1401,7 +1401,7 @@ BN"84"186;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"85"188;
 %"BUS_TOP_LEFT_RIP"
@@ -1410,7 +1410,7 @@ BN"85"188;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"86"187;
 %"BUS_TOP_LEFT_RIP"
@@ -1419,7 +1419,7 @@ BN"86"187;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"87"189;
 %"BUS_TOP_LEFT_RIP"
@@ -1428,7 +1428,7 @@ BN"87"189;
 HDL_TAP"TRUE"
 BODY_TYPE"PLUMBING"
 CDS_LIB"default";
-"BUS_END \NWC \NAC"7;
+"BUS_END \NWC \NAC"4;
 "NET_END \NWC \NAC"
 BN"88"161;
 %"vcc_bar"
@@ -1436,19 +1436,19 @@ BN"88"161;
 ;
 HDL_POWER"VP12"
 CDS_LIB"mtca_interface_board";
-"HOTSPOT_0"6;
+"HOTSPOT_0"7;
 %"SF-0603S300-2"
 "1","(1525,-300)","0","oxflib","I51";
 ;
 CDS_LIB"oxflib"
 CDS_LMAN_SYM_OUTLINE"-125,125,125,-125";
 "2"13;
-"1"6;
+"1"7;
 %"SF-0603FP015F-2"
 "1","(1175,-650)","0","oxflib","I52";
 ;
 CDS_LIB"oxflib"
 CDS_LMAN_SYM_OUTLINE"-125,125,125,-125";
-"1"4;
-"2"9;
+"1"6;
+"2"8;
 END.
