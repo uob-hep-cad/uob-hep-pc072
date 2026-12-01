@@ -2,11 +2,11 @@
 #
 # package up artwork for sending for manufacture
 #
-# This version tweaked for DUNE MIB v3b , v233
+# This version tweaked for DUNE MIB v3b , v236
 #
 # N.B. On Windows works with Gitbash but not MobaXterm
 #
-# David Cussans, November 2026
+# David Cussans, December 2026
 
 echo Board name $1
 #
@@ -26,7 +26,7 @@ echo Copying files to directory
 echo NB Make sure that the README file is correct.
 #
 # copy the artwork and drill files
-cp *.art $SUBDIR
+cp  mib_rev3b_v236*.art $SUBDIR
 cp *.ger $SUBDIR
 cp *.drl $SUBDIR
 cp *.rou $SUBDIR
@@ -44,15 +44,15 @@ cp *ipc2581*.xml $SUBDIR
 cp README $SUBDIR
 #
 # Copy the placement information
-cp placement_symbol_origin_233.txt $SUBDIR
+cp placement_symbol_origin_236.txt $SUBDIR
 #
 # Copy the schematics
-cp ${SCHEMATICSDIR}/dune_mib_v3b_5nov26.pdf $SUBDIR
+cp ${SCHEMATICSDIR}/dune_mib_v3b_1dec26.pdf $SUBDIR
 #
 # Copy the bill of materials
 #cp ../bom/*.xls $SUBDIR
 #cp ../bom/*.xlsx $SUBDIR
-cp ../bom/mib_v3b_v233_cleaned.xlsx $SUBDIR
+cp ../bom/mib_v3b_v236.xlsx $SUBDIR
 #
 echo Making zipfile $ZIPFILE
 #
