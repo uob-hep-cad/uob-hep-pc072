@@ -1,9 +1,9 @@
 FILE_TYPE=EXPANDEDPARTLIST;
-{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
+{ Packager-XL run on 30-Nov-2026 AT 19:19:17 }
 DIRECTIVES
  PST_VERSION='PST_HDL_CENTRIC_VERSION_0';
  ROOT_DRAWING='TOP_MIB_V3';
- POST_TIME='30-Nov-2026 AT 16:17:45';
+ POST_TIME='30-Nov-2026 AT 19:19:17';
  SOURCE_TOOL='PACKAGER_XL';
 END_DIRECTIVES;
 
@@ -2798,58 +2798,6 @@ oard_reocc.\02_ power\(sch_1):page2_i194@ocad_parts_lib.cap_np(chips)',
  PART_NUMBER='445-8173-1-ND',
  VALUE='0.1UF',
  PRIM_FILE='./ocad_parts_lib/cap_np/chips/chips.prt';
-
-PART_NAME
- C79 'CAPCERSMDCL2_0402-100NF,16V_GEN':
- ROOM='SFP_DFF_AND_FANOUT';
-
-SECTION_NUMBER 1
- '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_2P@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1_I808@CNPASSIVE.CAPCERSMDCL2(CHIPS)':
- C_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
-oard_reocc.\08_ timing\(sch_1):page1_i808@cnpassive.capcersmdcl2(chips)',
- P_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
-oard_reocc.\08_ timing\(sch_1):page1_i808@cnpassive.capcersmdcl2(chips)',
- PATH='I808',
- DRAWING='@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1',
- SIZE='1',
- DESIGNATORNAMEPROP='TIMING',
- PHYS_PAGE='1',
- XY='(13900,-7225)',
- ROT='0',
- VER='1',
- PACK_TYPE='0402',
- CDS_LIB='cnpassive',
- CDS_PART_NAME='CAPCERSMDCL2_0402-100NF,16V_GEN',
- VOLTAGE='16V_GEN',
- ROOM='SFP_DFF_AND_FANOUT',
- VALUE='100NF',
- PRIM_FILE='./archive_libs/cnpassive/capcersmdcl2/chips/chips.prt';
-
-PART_NAME
- C80 'CAPCERSMDCL2_0402-100NF,16V_GEN':
- ROOM='SFP_DFF_AND_FANOUT';
-
-SECTION_NUMBER 1
- '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_2P@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1_I809@CNPASSIVE.CAPCERSMDCL2(CHIPS)':
- C_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
-oard_reocc.\08_ timing\(sch_1):page1_i809@cnpassive.capcersmdcl2(chips)',
- P_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
-oard_reocc.\08_ timing\(sch_1):page1_i809@cnpassive.capcersmdcl2(chips)',
- PATH='I809',
- DRAWING='@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1',
- SIZE='1',
- DESIGNATORNAMEPROP='TIMING',
- PHYS_PAGE='1',
- XY='(13900,-7400)',
- ROT='0',
- VER='1',
- PACK_TYPE='0402',
- CDS_LIB='cnpassive',
- CDS_PART_NAME='CAPCERSMDCL2_0402-100NF,16V_GEN',
- VOLTAGE='16V_GEN',
- ROOM='SFP_DFF_AND_FANOUT',
- VALUE='100NF',
- PRIM_FILE='./archive_libs/cnpassive/capcersmdcl2/chips/chips.prt';
 
 PART_NAME
  C81 'CAP_NP-GRM21BR60J476ME15K,CAP_B':
@@ -9783,6 +9731,74 @@ oard_reocc.\05 trenz te0712 fpga module\(sch_1):page2_322p@discrete.r(chips)',
  PRIM_FILE='./discrete/r/chips/chips.prt';
 
 PART_NAME
+ R14 'RSMD0402_-00,':;
+
+SECTION_NUMBER 1
+ '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_2P@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1_I839@CNPASSIVE.RSMD0402(CHIPS)':
+ C_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
+oard_reocc.\08_ timing\(sch_1):page1_i839@cnpassive.rsmd0402(chips)',
+ P_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
+oard_reocc.\08_ timing\(sch_1):page1_i839@cnpassive.rsmd0402(chips)',
+ PATH='I839',
+ DRAWING='@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1',
+ SIZE='1',
+ TOL_ON_OFF='ON',
+ TC2='RTMPQ',
+ TC1='RTMPL',
+ SLOPE='RSMAX',
+ POSTOL='RTOL%',
+ NEGTOL='RTOL%',
+ MAX_TEMP='RTMAX',
+ DIST='FLAT',
+ POWER='RMAX',
+ DESIGNATORNAMEPROP='TIMING',
+ PHYS_PAGE='1',
+ XY='(13900,-7225)',
+ ROT='0',
+ VER='1',
+ PACK_TYPE='',
+ CDS_LIB='cnpassive',
+ CDS_PART_NAME='RSMD0402_-00,',
+ VOLTAGE='RVMAX',
+ TOL='',
+ VALUE='00',
+ PRIM_FILE='./archive_libs/cnpassive/rsmd0402/chips/chips.prt';
+
+PART_NAME
+ R15 'RSMD0402_-00,':;
+
+SECTION_NUMBER 1
+ '@MTCA_INTERFACE_BOARD_REOCC.TOP_MIB_V3(SCH_1):PAGE2_2P@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1_I840@CNPASSIVE.RSMD0402(CHIPS)':
+ C_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
+oard_reocc.\08_ timing\(sch_1):page1_i840@cnpassive.rsmd0402(chips)',
+ P_PATH='@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_b~
+oard_reocc.\08_ timing\(sch_1):page1_i840@cnpassive.rsmd0402(chips)',
+ PATH='I840',
+ DRAWING='@MTCA_INTERFACE_BOARD_REOCC.08_ TIMING(SCH_1):PAGE1',
+ SIZE='1',
+ TOL_ON_OFF='ON',
+ TC2='RTMPQ',
+ TC1='RTMPL',
+ SLOPE='RSMAX',
+ POSTOL='RTOL%',
+ NEGTOL='RTOL%',
+ MAX_TEMP='RTMAX',
+ DIST='FLAT',
+ POWER='RMAX',
+ DESIGNATORNAMEPROP='TIMING',
+ PHYS_PAGE='1',
+ XY='(13900,-7400)',
+ ROT='0',
+ VER='1',
+ PACK_TYPE='',
+ CDS_LIB='cnpassive',
+ CDS_PART_NAME='RSMD0402_-00,',
+ VOLTAGE='RVMAX',
+ TOL='',
+ VALUE='00',
+ PRIM_FILE='./archive_libs/cnpassive/rsmd0402/chips/chips.prt';
+
+PART_NAME
  R16 'R-311-24.9LRCT-ND,R-311-24.9LRA':
  ROOM='JTAG',
  REUSE_ID='38';
@@ -12335,6 +12351,7 @@ oard_reocc.\02_ power\(sch_1):page1_117p@discrete.r(chips)',
  SEC='1',
  CDS_LIB='discrete',
  CDS_PART_NAME='R-ERJ-2RKF4991X,R-RES0402',
+ BOM_IGNORE='TRUE',
  ROOM='VP3V3',
  PART_NUMBER='ERJ-2RKF4991X',
  VALUE='4.99k',

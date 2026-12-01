@@ -2,66 +2,101 @@
 |                                 ECO   REPORT                                 |
 |                                                                    Page   1  |
 |------------------------------------------------------------------------------|
-|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
-|                                                    Mon Nov 30 16:17:51 2026  |
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
 |------------------------------------------------------------------------------|
 | NET CHANGES                                                                  |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-  MP3V3        pins MOVED FROM this net (to net name listed on right)
-                                 DS2.1            167.72    5.10
-                                                 UNNAMED_1_KINGBRIGHTKPA_I253_1
+  DCT_DAT2_N   pins ADDED TO this existing net (pins not previously on any net)
+                                 R15.2                          
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
-  UNNAMED_1_KINGBRIGHTKPA_I253_2 pins MOVED FROM this net (to net name listed on right)
-                                 DS2.2            167.72    2.70
-                                                                          MP3V3
-                                 R4.2             168.35    9.60
-                                                 UNNAMED_1_KINGBRIGHTKPA_I253_1
+  DCT_DAT2_P   pins ADDED TO this existing net (pins not previously on any net)
+                                 R14.2                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  DIRECT_US_DATA_2_N pins ADDED TO this existing net (pins not previously on any net)
+                                 R15.1                          
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  DIRECT_US_DATA_2_P pins ADDED TO this existing net (pins not previously on any net)
+                                 R14.1                          
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   2  |
 |------------------------------------------------------------------------------|
-|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
-|                                                    Mon Nov 30 16:17:51 2026  |
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
 |------------------------------------------------------------------------------|
 | COMPONENT DEFINITION added to design                                         |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |    device type                                                               |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- 24AA256UID-I/SN-24AA256UID-I/SB
+ RSMD0402_-00,
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   3  |
 |------------------------------------------------------------------------------|
-|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
-|                                                    Mon Nov 30 16:17:51 2026  |
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
 |------------------------------------------------------------------------------|
-| COMPONENTS CHANGED from one device type to another in design                 |
+| COMPONENTS DELETED from design                                               |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
-|    ref des        | new device type     |   x   |   y   |  old  device type  |
+|    ref des        |    device type      |   x   |   y                        |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- U18                 24AA256UID-I/SN-24AA256UID-I/SB   37.75   65.50 24AA025E48T-I/SN-24AA025E48T-IB
+ C79                 CAPCERSMDCL2_0402-100NF,16V_GEN  138.85   66.85
+ C80                 CAPCERSMDCL2_0402-100NF,16V_GEN  138.85   65.75
 |------------------------------------------------------------------------------|
 |                                 ECO   REPORT                                 |
 |                                                                    Page   4  |
 |------------------------------------------------------------------------------|
-|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v233.brd     |
-|                                                    Mon Nov 30 16:17:51 2026  |
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
+|------------------------------------------------------------------------------|
+| COMPONENTS ADDED to design                                                   |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        |    device type                                           |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R14                 RSMD0402_-00,         
+ R15                 RSMD0402_-00,         
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
 |------------------------------------------------------------------------------|
 | SLOT PROPERTIES added to design                                              |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
 |   slot_id    |   x   |   y   |   property   |             value              |
 |- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
- U18.4            37.75   65.50 DESCRIPTION    IC EEPROM 2K I2C 400KHZ 8SOIC
- U18.4            37.75   65.50 PRIM_FILE      ./ocad_parts_lib/24aa256uid#2di#2fsn/chips/chips.prt
- U18.4            37.75   65.50 ROOM           EEPROM
- U18.4            37.75   65.50 XY             (8850,-4950)
+ R14.2                          PRIM_FILE      ./archive_libs/cnpassive/rsmd0402/chips/chips.prt
+ R14.2                          SIZE           1
+ R14.2                          XY             (13900,-7225)
+ R15.2                          PRIM_FILE      ./archive_libs/cnpassive/rsmd0402/chips/chips.prt
+ R15.2                          SIZE           1
+ R15.2                          XY             (13900,-7400)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   6  |
 |------------------------------------------------------------------------------|
-|       Nets changed          :       3                                        |
+|  C:.../mtca_interface_board_reocc/top_mib_v3/physical/mib_rev3b_v234.brd     |
+|                                                    Mon Nov 30 19:19:28 2026  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ R14.1                          CDS_PINID      A(0)
+ R14.2                          CDS_PINID      B(0)
+ R15.1                          CDS_PINID      A(0)
+ R15.2                          CDS_PINID      B(0)
+|------------------------------------------------------------------------------|
+|       Nets changed          :       4                                        |
 |       Comp definitions added:       1                                        |
-|       Components changed    :       1                                        |
-|       Slot property added   :       4                                        |
+|       Components added      :       2                                        |
+|       Components deleted    :       2                                        |
+|       Pin property added    :       4                                        |
+|       Slot property added   :       6                                        |
 |                                                                              |
-|   Total ECO changes reported:       9                                        |
+|   Total ECO changes reported:      19                                        |
 |------------------------------------------------------------------------------|

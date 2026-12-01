@@ -1,6 +1,6 @@
 FILE_TYPE=PINLIST;
-{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
-TIME=' COMPILATION ON 30-Nov-2026 AT 16:17:45';
+{ Packager-XL run on 30-Nov-2026 AT 19:19:17 }
+TIME=' COMPILATION ON 30-Nov-2026 AT 19:19:17';
 primitive '155060RS73200';body 'WURTH_SMSW';
     'WURTH SMSW':'(1)';
     'A':'(2)';
@@ -800,6 +800,10 @@ primitive 'RES_SR_LVK12-0.05,1%';body 'RES_SR';
     'C2'<0>:'(2)';BIDI;
     'S1'<0>:'(3)';BIDI;
     'S2'<0>:'(4)';BIDI;
+end_primitive;
+primitive 'RSMD0402_-00,';body 'RSMD0402';
+    'A'<0>:'(1)';BIDI;
+    'B'<0>:'(2)';BIDI;
 end_primitive;
 primitive 'RSMD0402_1/16W-1K,1%';body 'RSMD0402';
     'A'<0>:'(1)';BIDI;

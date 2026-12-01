@@ -1,4 +1,4 @@
--- pcdb file, Rev:1.0 written by Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024 on Wed Oct  7 13:13:05 2026
+-- pcdb file, Rev:1.0 written by Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024 on Mon Nov 30 19:18:59 2026
 #ISCELL
   mtca_interface_board gnd *
   page1_141p
@@ -237,12 +237,6 @@
   cninterface 74avc1t45 *
   page1_i803
 #CELL
-  cnpassive capcersmdcl2 *
-  page1_i808
-#CELL
-  cnpassive capcersmdcl2 *
-  page1_i809
-#CELL
   discrete r *
   page1_i810
 #CELL
@@ -302,6 +296,12 @@
 #ISCELL
   mtca_interface_board gnd *
   page1_i838
+#CELL
+  cnpassive rsmd0402 *
+  page1_i839
+#CELL
+  cnpassive rsmd0402 *
+  page1_i840
 #ISCELL
   bris_cds_standard a3-2000 *
   *

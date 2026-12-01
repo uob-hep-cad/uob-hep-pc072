@@ -1,4 +1,4 @@
-{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
+{ Packager-XL run on 30-Nov-2026 AT 19:19:17 }
 FILE_TYPE = BACK_ANNOTATION;
 DRAWING = "@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_1p@mtca_interface_board_reocc.\02_ power\(sch_1):page1";
 BODY = "R","108P": LOCATION = "R85" #&CDS_LOCATION = "R85" #SEC = "1" #&SEC_TYPE = "" !CDS_SEC = "1";
@@ -468,12 +468,6 @@ BODY = "74AVC1T45","I803": LOCATION = "IC7" #&CDS_LOCATION = "IC7" &SEC = "1" #&
 "GND":   PN = "2"  !CDS_PN = "2";
 "VCCA":   PN = "1"  !CDS_PN = "1";
 "VCCB":   PN = "6"  !CDS_PN = "6";
-BODY = "CAPCERSMDCL2","I808": LOCATION = "C79" #&CDS_LOCATION = "C79" &SEC = "1" #&CDS_SEC = "1";
-"A<0>":   PN = "1"  !CDS_PN = "1";
-"B<0>":   PN = "2"  !CDS_PN = "2";
-BODY = "CAPCERSMDCL2","I809": LOCATION = "C80" #&CDS_LOCATION = "C80" &SEC = "1" #&CDS_SEC = "1";
-"A<0>":   PN = "1"  !CDS_PN = "1";
-"B<0>":   PN = "2"  !CDS_PN = "2";
 BODY = "R","I810": LOCATION = "R10" #&CDS_LOCATION = "R10" &SEC = "1" #&CDS_SEC = "1";
 "1":   PN = "1"  !CDS_PN = "1";
 "2":   PN = "2"  !CDS_PN = "2";
@@ -499,6 +493,12 @@ BODY = "R","I836": LOCATION = "R9" #&CDS_LOCATION = "R9" #SEC = "1" #&SEC_TYPE =
 "1":   PN = "1"  !CDS_PN = "1";
 "2":   PN = "2"  !CDS_PN = "2";
 BODY = "RSMD0603","I837": LOCATION = "R12" #&CDS_LOCATION = "R12" &SEC = "1" #&CDS_SEC = "1";
+"A<0>":   PN = "1"  !CDS_PN = "1";
+"B<0>":   PN = "2"  !CDS_PN = "2";
+BODY = "RSMD0402","I839": LOCATION = "R14" #&CDS_LOCATION = "R14" &SEC = "1" #&CDS_SEC = "1";
+"A<0>":   PN = "1"  !CDS_PN = "1";
+"B<0>":   PN = "2"  !CDS_PN = "2";
+BODY = "RSMD0402","I840": LOCATION = "R15" #&CDS_LOCATION = "R15" &SEC = "1" #&CDS_SEC = "1";
 "A<0>":   PN = "1"  !CDS_PN = "1";
 "B<0>":   PN = "2"  !CDS_PN = "2";
 DRAWING = "@mtca_interface_board_reocc.top_mib_v3(sch_1):page2_2p@mtca_interface_board_reocc.\08_ timing\(sch_1):page2";
@@ -1079,8 +1079,7 @@ BODY = "TVS_2X","314P": LOCATION = "D9" #&CDS_LOCATION = "D9" #SEC = "1" #&SEC_T
 "A":   PN = "2"  !CDS_PN = "2";
 "K":   PN = "1"  !CDS_PN = "1";
 BODY = "24AA256UID-I/SN","316P": LOCATION = "U18" #&CDS_LOCATION = "U18" &SEC = "1" #&CDS_SEC = "1",
-     #DESIGNATORNAMEPROP = "TE0712",
-     #REUSE_ID = "5";
+     #DESIGNATORNAMEPROP = "TE0712";
 "A0":   PN = "1"  !CDS_PN = "1";
 "A1":   PN = "2"  !CDS_PN = "2";
 "A2":   PN = "3"  !CDS_PN = "3";

@@ -2,51 +2,51 @@ FILE_TYPE = CONNECTIVITY;
 {Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024}
 "PAGE_NUMBER" = 2;
 0"NC";
-1"GND\G";
-2"VCC3V3\G";
+1"VP1V8\G";
+2"GND\G";
 3"VCC3V3\g";
 4"P2V5\g";
-5"DFF_REF_CLK_P";
-6"DFF_REF_CLK_N";
-7"GND\G";
-8"I2C_SEL";
-9"CLK_SEL1";
-10"CLKIN3_P";
-11"SCOPE_P";
-12"REFCLK_OUT0_P";
-13"REFCLK_OUT0_N";
-14"REFCLK_OUT1_N";
-15"REFCLK_OUT1_P";
-16"CLKIN1_P";
-17"CLKIN2_P";
-18"CLKIN1_N";
-19"CLK_SEL0";
-20"XB";
-21"VDDA_CLK";
-22"CLK_I2C_SCL";
-23"CLK_I2C_SDA";
-24"CLK_TST_N";
-25"CLK_TST_P";
-26"CLKGEN_LOL";
-27"CLKGEN_CLK_N<0>";
-28"CLKGEN_CLK_P<0>";
-29"CLKGEN_CLK_N<1>";
-30"CLKGEN_CLK_P<1>";
-31"FBCLK_N";
-32"FBCLK_P";
-33"CLKIN3_N";
-34"CLKIN0_P";
-35"CLKIN0_N";
-36"XA";
-37"VDDO_CLK";
+5"VCC3V3\G";
+6"DFF_REF_CLK_P";
+7"DFF_REF_CLK_N";
+8"GND\G";
+9"I2C_SEL";
+10"CLK_SEL1";
+11"CLKIN3_P";
+12"SCOPE_P";
+13"REFCLK_OUT0_P";
+14"REFCLK_OUT0_N";
+15"REFCLK_OUT1_N";
+16"REFCLK_OUT1_P";
+17"CLKIN1_P";
+18"CLKIN2_P";
+19"CLKIN1_N";
+20"CLK_SEL0";
+21"XB";
+22"VDDA_CLK";
+23"CLK_I2C_SCL";
+24"CLK_I2C_SDA";
+25"CLK_TST_N";
+26"CLK_TST_P";
+27"CLKGEN_LOL";
+28"CLKGEN_CLK_N<0>";
+29"CLKGEN_CLK_P<0>";
+30"CLKGEN_CLK_N<1>";
+31"CLKGEN_CLK_P<1>";
+32"FBCLK_N";
+33"FBCLK_P";
+34"CLKIN3_N";
+35"CLKIN0_P";
+36"CLKIN0_N";
+37"XA";
+38"VDDO_CLK";
+40"CLKGEN_RST";
 39"CLKGEN_RST";
-38"CLKGEN_RST";
-40"FBCLK_N";
-41"SFP2_CLKGEN_P";
-42"SFP2_CLKGEN_N";
-43"SFP0_CLKGEN_P";
-44"GND\G";
-45"VP1V8\G";
+41"FBCLK_N";
+42"SFP2_CLKGEN_P";
+43"SFP2_CLKGEN_N";
+44"SFP0_CLKGEN_P";
+45"GND\G";
 46"GND\G";
 47"GND\G";
 48"CLK_I2C_SCL";
@@ -81,7 +81,7 @@ FILE_TYPE = CONNECTIVITY;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"VP1V8"
 ROOM"CLK_GEN_X12";
-"HOTSPOT_0"45;
+"HOTSPOT_0"1;
 %"gnd"
 "1","(6550,-3575)","2","mtca_interface_board","133P";
 ;
@@ -127,7 +127,7 @@ XNET_PINS"1"
 $PN"1"64;
 "2"
 XNET_PINS"1"
-$PN"2"16;
+$PN"2"17;
 %"cap_np_0"
 "1","(1750,-2800)","3","ocad_parts_lib","266P";
 ;
@@ -156,10 +156,10 @@ SEC"1"
 ROOM"CLK_GEN_X12";
 "1"
 XNET_PINS"1"
-$PN"1"43;
+$PN"1"44;
 "2"
 XNET_PINS"1"
-$PN"2"34;
+$PN"2"35;
 %"ind"
 "1","(975,-1250)","1","ind","268P";
 ;
@@ -177,7 +177,7 @@ SEC"1"
 PART_NUMBER"BLM18AG121SN1D"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"45;
+$PN"1"1;
 "2"
 $PN"2"51;
 %"r"
@@ -205,7 +205,7 @@ ROOM"CLK_GEN_X12";
 "1"
 $PN"1"72;
 "2"
-$PN"2"11;
+$PN"2"12;
 %"r"
 "1","(2675,-2500)","3","discrete","270P";
 ;
@@ -230,7 +230,7 @@ DESCRIPTION"RES SMD 4.99K OHM 1% 1/10W 0402"
 POWER"1/10 W"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"7;
+$PN"1"8;
 "2"
 $PN"2"67;
 %"cap_np_0"
@@ -261,10 +261,10 @@ SEC"1"
 ROOM"CLK_GEN_X12";
 "1"
 XNET_PINS"1"
-$PN"1"40;
+$PN"1"41;
 "2"
 XNET_PINS"1"
-$PN"2"33;
+$PN"2"34;
 %"r"
 "1","(1575,-2325)","4","discrete","278P";
 ;
@@ -289,9 +289,9 @@ REUSE_ANNOTATE"TRUE"
 SEC"1"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"39,38;
+$PN"1"40,39;
 "2"
-$PN"2"2;
+$PN"2"5;
 %"r"
 "1","(1775,-2150)","3","discrete","279P";
 ;
@@ -316,9 +316,9 @@ REUSE_ANNOTATE"TRUE"
 PART_NUMBER"ERJ-2RKF4991X"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"2;
+$PN"1"5;
 "2"
-$PN"2"8;
+$PN"2"9;
 %"si5395a-a-gm"
 "1","(3800,-2900)","0","ocad_parts_lib","285P";
 ;
@@ -341,31 +341,31 @@ CDS_LIB"ocad_parts_lib"
 CDS_LOCATION"U6"
 VALUE"SI5395A-A-GM";
 "OUT1"
-$PN"28"15;
+$PN"28"16;
 "IN1"
-$PN"1"16;
+$PN"1"17;
 "IN2"
-$PN"14"17;
+$PN"14"18;
 "OUT2"
 $PN"31"0;
 "OUT3"
 $PN"35"0;
 "IN1B \B"
-$PN"2"18;
+$PN"2"19;
 "IN_SEL0"
-$PN"3"19;
+$PN"3"20;
 "IN_SEL1"
-$PN"4"9;
+$PN"4"10;
 "RSVD"
 $PN"5"0;
 "RSTB \B"
-$PN"6"39,38;
+$PN"6"40,39;
 "X1/NC"
 $PN"7"0;
 "XA/NC"
-$PN"8"36;
+$PN"8"37;
 "XB/NC"
-$PN"9"20;
+$PN"9"21;
 "X2/NC"
 $PN"10"0;
 "OEB \B"
@@ -373,59 +373,59 @@ $PN"11"67;
 "INTRB"
 $PN"12"50;
 "VDDA"
-$PN"13"21;
+$PN"13"22;
 "IN2B \B"
 $PN"15"66;
 "SCLK"
-$PN"16"22;
+$PN"16"23;
 "A1/SDO"
-$PN"17"7;
+$PN"17"8;
 "SDA/SDIO"
-$PN"18"23;
+$PN"18"24;
 "A0/CSB \B"
-$PN"19"7;
+$PN"19"8;
 "OUT0AB"
 $PN"20"0;
 "OUT0A"
 $PN"21"0;
 "VDDO0"
-$PN"22"37;
+$PN"22"38;
 "OUT0B"
-$PN"23"13;
+$PN"23"14;
 "OUT0"
-$PN"24"12;
+$PN"24"13;
 "FDEC"
 $PN"25"69;
 "VDDO1"
-$PN"26"37;
+$PN"26"38;
 "OUT1B"
-$PN"27"14;
+$PN"27"15;
 "VDDO2"
-$PN"29"37;
+$PN"29"38;
 "OUT2B"
 $PN"30"0;
 "VDD0"
 $PN"32"51;
 "VDDO3"
-$PN"33"37;
+$PN"33"38;
 "OUT3B"
 $PN"34"0;
 "VDDO4"
-$PN"36"37;
+$PN"36"38;
 "OUT4B"
-$PN"37"6;
+$PN"37"7;
 "OUT4"
-$PN"38"5;
+$PN"38"6;
 "I2C_SEL"
-$PN"39"8;
+$PN"39"9;
 "VDDO5"
-$PN"40"37;
+$PN"40"38;
 "OUT5B"
-$PN"41"24;
+$PN"41"25;
 "OUT5"
-$PN"42"25;
+$PN"42"26;
 "VDDO6"
-$PN"43"37;
+$PN"43"38;
 "OUT6B"
 $PN"44"0;
 "OUT6"
@@ -433,43 +433,43 @@ $PN"45"0;
 "VDD1"
 $PN"46"51;
 "LOLB"
-$PN"47"26;
+$PN"47"27;
 "FINC"
 $PN"48"69;
 "VDDO7"
-$PN"49"37;
+$PN"49"38;
 "OUT7B"
-$PN"50"27;
+$PN"50"28;
 "OUT7"
-$PN"51"28;
+$PN"51"29;
 "VDDO8"
-$PN"52"37;
+$PN"52"38;
 "OUT8B"
-$PN"53"29;
+$PN"53"30;
 "OUT8"
-$PN"54"30;
+$PN"54"31;
 "OUT9B"
 $PN"55"0;
 "OUT9"
 $PN"56"0;
 "VDDO9"
-$PN"57"37;
+$PN"57"38;
 "OUT9AB"
-$PN"58"31;
+$PN"58"32;
 "OUT9A"
-$PN"59"32;
+$PN"59"33;
 "VDD2"
 $PN"60"51;
 "IN3/FB_IN"
-$PN"61"10;
+$PN"61"11;
 "IN3B/FB_INB \B"
-$PN"62"33;
+$PN"62"34;
 "IN0"
-$PN"63"34;
+$PN"63"35;
 "IN0B \B"
-$PN"64"35;
+$PN"64"36;
 "GND_PAD"
-$PN"65"1;
+$PN"65"2;
 %"cap_np_0"
 "1","(1750,-2850)","1","ocad_parts_lib","286P";
 ;
@@ -501,7 +501,7 @@ XNET_PINS"1"
 $PN"1"61;
 "2"
 XNET_PINS"1"
-$PN"2"35;
+$PN"2"36;
 %"r"
 "1","(6875,-3000)","3","discrete","288P";
 ;
@@ -559,7 +559,7 @@ XNET_PINS"1"
 $PN"1"65;
 "2"
 XNET_PINS"1"
-$PN"2"18;
+$PN"2"19;
 %"r"
 "1","(6375,-3250)","0","discrete","296P";
 ;
@@ -608,9 +608,9 @@ JEDEC_TYPE"res0402"
 VALUE"100"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"10;
+$PN"1"11;
 "2"
-$PN"2"33;
+$PN"2"34;
 %"r"
 "1","(6625,-3250)","0","discrete","299P";
 ;
@@ -659,9 +659,9 @@ CDS_LOCATION"R27"
 VALUE"100"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"34;
+$PN"1"35;
 "2"
-$PN"2"35;
+$PN"2"36;
 %"r"
 "1","(2275,-2975)","1","discrete","302P";
 ;
@@ -685,9 +685,9 @@ SOURCE_PACKAGE"R"
 VALUE"100"
 ROOM"CLK_GEN_X12";
 "1"
-$PN"1"16;
+$PN"1"17;
 "2"
-$PN"2"18;
+$PN"2"19;
 %"cap_np_0"
 "1","(1750,-3250)","3","ocad_parts_lib","305P";
 ;
@@ -719,7 +719,7 @@ XNET_PINS"1"
 $PN"1"62;
 "2"
 XNET_PINS"1"
-$PN"2"10;
+$PN"2"11;
 %"gnd"
 "1","(4825,-1525)","2","mtca_interface_board","44P";
 ;
@@ -733,28 +733,28 @@ ROOM"CLK_GEN_X12";
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"CLK_GEN_X12";
-"HOTSPOT_0"1;
+"HOTSPOT_0"2;
 %"gnd"
 "1","(1950,-2450)","2","mtca_interface_board","47P";
 ;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"CLK_GEN_X12";
-"HOTSPOT_0"7;
+"HOTSPOT_0"8;
 %"gnd"
 "1","(725,-1775)","2","mtca_interface_board","8P";
 ;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"GND"
 ROOM"CLK_GEN_X12";
-"HOTSPOT_0"44;
+"HOTSPOT_0"45;
 %"vcc_bar"
 "1","(1525,-1925)","0","mtca_interface_board","9P";
 ;
 CDS_LIB"mtca_interface_board"
 HDL_POWER"VCC3V3"
 ROOM"CLK_GEN_X12";
-"HOTSPOT_0"2;
+"HOTSPOT_0"5;
 %"r"
 "1","(2300,-3125)","1","discrete","I319";
 ;
@@ -778,7 +778,7 @@ VALUE"100"
 ROOM"CLK_GEN_X12"
 CDS_LOCATION"R27";
 "1"
-$PN"1"17;
+$PN"1"18;
 "2"
 $PN"2"66;
 %"cap_np_0"
@@ -809,10 +809,10 @@ ROOM"CLK_GEN_X12"
 CDS_LOCATION"C35";
 "1"
 XNET_PINS"1"
-$PN"1"41;
+$PN"1"42;
 "2"
 XNET_PINS"1"
-$PN"2"17;
+$PN"2"18;
 %"cap_np_0"
 "1","(1775,-3150)","1","ocad_parts_lib","I321";
 ;
@@ -841,7 +841,7 @@ ROOM"CLK_GEN_X12"
 CDS_LOCATION"C36";
 "1"
 XNET_PINS"1"
-$PN"1"42;
+$PN"1"43;
 "2"
 XNET_PINS"1"
 $PN"2"66;
@@ -868,7 +868,7 @@ DISTRIBUTOR_PARTNUMBER"490-1011-2-ND"
 ROOM"CLK_GEN_X12"
 CDS_LOCATION"L2";
 "1"
-$PN"1"37;
+$PN"1"38;
 "2"
 $PN"2"68;
 %"P2V5"
@@ -891,7 +891,7 @@ NEEDS_NO_SIZE"TRUE"
 DESIGNATORNAMEPROP"TIMING"
 ROOM"CLK_GEN_X12"
 $SEC"?";
-"A\NAC"11;
+"A\NAC"12;
 %"PCOAX"
 "1","(7750,-3100)","0","cnconnector","I333";
 ;
@@ -933,8 +933,8 @@ PACK_TYPE"145"
 POWER_GROUP"VDD=AVDD"
 VALUE"50MHZ"
 $SEC"?";
-"OUTN \B"20;
-"OUTP"36;
+"OUTN \B"21;
+"OUTP"37;
 "ENDIS"71;
 %"AVDD"
 "1","(1725,-3525)","0","cnpower","I342";
@@ -1009,9 +1009,9 @@ SEC"1"
 ROOM"CLK_GEN_X12"
 CDS_LOCATION"R30";
 "1"
-$PN"1"20;
+$PN"1"21;
 "2"
-$PN"2"36;
+$PN"2"37;
 %"IOPORT"
 "1","(8375,-1600)","0","standard","I351";
 ;
@@ -1044,7 +1044,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1060,7 +1060,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1076,7 +1076,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1092,7 +1092,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1108,7 +1108,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1124,7 +1124,7 @@ PACK_TYPE"0402"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1172,7 +1172,7 @@ PACK_TYPE"0603"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
+$PN"#"45;
 "B <SIZE-1..0>\NAC"
 $PN"#"51;
 %"CAPCERSMDCL2"
@@ -1252,7 +1252,7 @@ DESIGNATORNAMEPROP"TIMING"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"25;
+$PN"#"26;
 "B <SIZE-1..0>\NAC"
 $PN"#"72;
 %"CAPCERSMDCL2"
@@ -1268,7 +1268,7 @@ DESIGNATORNAMEPROP"TIMING"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"24;
+$PN"#"25;
 "B <SIZE-1..0>\NAC"
 $PN"#"73;
 %"CAPCERSMDCL2"
@@ -1284,9 +1284,9 @@ PACK_TYPE"0603"
 ROOM"CLK_GEN_X12"
 $SEC"?";
 "A <SIZE-1..0>\NAC"
-$PN"#"44;
-"B <SIZE-1..0>\NAC"
 $PN"#"45;
+"B <SIZE-1..0>\NAC"
+$PN"#"1;
 %"CAPCERSMDCL2"
 "1","(725,-3800)","1","cnpassive","I369";
 ;
@@ -1318,7 +1318,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(5150,-1025)","1","cnpassive","I371";
 ;
@@ -1334,7 +1334,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(5000,-1025)","1","cnpassive","I372";
 ;
@@ -1350,7 +1350,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4850,-1025)","1","cnpassive","I373";
 ;
@@ -1366,7 +1366,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4700,-1025)","1","cnpassive","I374";
 ;
@@ -1382,7 +1382,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4550,-1025)","1","cnpassive","I375";
 ;
@@ -1398,7 +1398,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4400,-1025)","1","cnpassive","I376";
 ;
@@ -1414,7 +1414,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4250,-1025)","1","cnpassive","I377";
 ;
@@ -1430,7 +1430,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(4100,-1025)","1","cnpassive","I378";
 ;
@@ -1446,7 +1446,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(3950,-1025)","1","cnpassive","I379";
 ;
@@ -1462,7 +1462,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(5600,-1025)","1","cnpassive","I380";
 ;
@@ -1478,7 +1478,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(5350,-1025)","1","cnpassive","I381";
 ;
@@ -1494,7 +1494,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"47;
 "B <SIZE-1..0>\NAC"
-$PN"#"37;
+$PN"#"38;
 %"CAPCERSMDCL2"
 "1","(2150,-525)","1","cnpassive","I382";
 ;
@@ -1510,7 +1510,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"46;
 "B <SIZE-1..0>\NAC"
-$PN"#"21;
+$PN"#"22;
 %"CAPCERSMDCL2"
 "1","(1875,-525)","1","cnpassive","I385";
 ;
@@ -1526,7 +1526,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"46;
 "B <SIZE-1..0>\NAC"
-$PN"#"21;
+$PN"#"22;
 %"CAPCERSMDCL2"
 "1","(1625,-525)","1","cnpassive","I386";
 ;
@@ -1542,7 +1542,7 @@ $SEC"?";
 "A <SIZE-1..0>\NAC"
 $PN"#"46;
 "B <SIZE-1..0>\NAC"
-$PN"#"21;
+$PN"#"22;
 %"ind"
 "1","(1275,-350)","1","ind","I387";
 ;
@@ -1562,7 +1562,7 @@ CDS_LOCATION"L10";
 "1"
 $PN"1"3;
 "2"
-$PN"2"21;
+$PN"2"22;
 %"CAPCERSMDCL2"
 "1","(975,-525)","1","cnpassive","I389";
 ;

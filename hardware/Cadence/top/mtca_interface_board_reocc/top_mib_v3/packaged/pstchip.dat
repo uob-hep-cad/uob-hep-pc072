@@ -1,5 +1,5 @@
 FILE_TYPE = LIBRARY_PARTS;
-{ Packager-XL run on 30-Nov-2026 AT 16:17:45 }
+{ Packager-XL run on 30-Nov-2026 AT 19:19:17 }
 primitive '155060RS73200';
   pin
     'WURTH SMSW':
@@ -5675,6 +5675,45 @@ K.pdf';
       PARENT_PART_TYPE='RES_SR';
       PARENT_PPT='RES_SR';
       PARENT_PPT_PART='RES_SR_LVK12-0.05,1%';
+  end_body;
+end_primitive;
+primitive 'RSMD0402_-00,';
+  pin
+    'A'<0>:
+      PIN_NUMBER='(1)';
+      PIN_GROUP='1';
+      INPUT_LOAD='(*,*)';
+      OUTPUT_LOAD='(*,*)';
+      BIDIRECTIONAL='TRUE';
+      PINUSE='BI';
+    'B'<0>:
+      PIN_NUMBER='(2)';
+      PIN_GROUP='1';
+      INPUT_LOAD='(*,*)';
+      OUTPUT_LOAD='(*,*)';
+      BIDIRECTIONAL='TRUE';
+      PINUSE='BI';
+  end_pin;
+  body
+      PART_NAME='RSMD0402';
+      BODY_NAME='RSMD0402';
+      CLASS='DISCRETE';
+      PINCOUNT='2';
+      SIZE='1';
+      PHYS_DES_PREFIX='R';
+      DESCRIPTION='0402 Size SMD Jumper';
+      CASE='0402';
+      SMD='YES';
+      STATUS='Not Preferred';
+      PART_NUMBER='R0402_00_JUMPER';
+      VALUE='00';
+      TOL='';
+      PWR='';
+      JEDEC_TYPE='C0402';
+      MANUFACTURER='GENERIC';
+      PARENT_PART_TYPE='RSMD0402_';
+      PARENT_PPT='RSMD0402';
+      PARENT_PPT_PART='RSMD0402_-00,';
   end_body;
 end_primitive;
 primitive 'RSMD0402_1/16W-1K,1%';
