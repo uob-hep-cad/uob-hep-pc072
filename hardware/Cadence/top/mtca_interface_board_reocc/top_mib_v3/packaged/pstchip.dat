@@ -1,5 +1,5 @@
 FILE_TYPE = LIBRARY_PARTS;
-{ Packager-XL run on 01-Dec-2026 AT 12:05:34 }
+{ Packager-XL run on 01-Dec-2026 AT 13:44:16 }
 primitive '155060RS73200';
   pin
     'WURTH SMSW':
@@ -8648,7 +8648,7 @@ primitive 'TP_HOLE-1.0MM';
       PARENT_PPT_PART='TP_HOLE-1.0MM';
   end_body;
 end_primitive;
-primitive 'TRANS MOSFET_GSD-PJE8408,SOT523';
+primitive 'TRANS MOSFET_GSD-PJE8406,SOT523';
   pin
     'S':
       PIN_NUMBER='(2)';
@@ -8677,17 +8677,18 @@ primitive 'TRANS MOSFET_GSD-PJE8408,SOT523';
       UNKNOWN_LOADING='TRUE';
       BODY_NAME='TRANS MOSFET';
       STATUS='';
-      PART_NUMBER='PJE8408';
+      PART_NUMBER='PJE8406';
       MANUFACTURER='PANJIT SEMICONDUCTOR';
-      DESCRIPTION='500mA 20V N-Channel Enhancement Mode MOSFET';
-      DATASHEET_URL='file://cern.ch/dfs/services/cdslib/datasheets/pje8408.pdf';
+      DESCRIPTION='800mA Vds max 20V Vgs max 12V N-Channel Enhancement Mode MOSF~
+ET';
+      DATASHEET_URL='';
       PINCOUNT='3';
       SMD='YES';
       CASE='SOT523-3';
       JEDEC_TYPE='SOTFL50P160X60-3N';
       PARENT_PART_TYPE='TRANS MOSFET_GSD';
       PARENT_PPT='TRANS MOSFET';
-      PARENT_PPT_PART='TRANS MOSFET_GSD-PJE8408,SOT523';
+      PARENT_PPT_PART='TRANS MOSFET_GSD-PJE8406,SOT523';
   end_body;
 end_primitive;
 primitive 'TVS_2X-PGB1010603NR,TVS_2X-D06A';
