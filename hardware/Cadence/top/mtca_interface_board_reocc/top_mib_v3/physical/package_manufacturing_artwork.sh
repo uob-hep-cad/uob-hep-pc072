@@ -39,7 +39,7 @@ cp art_param.txt $SUBDIR
 # cp *.tgz $SUBDIR
 #
 # copy any IPC2581 file
-cp *ipc2581*.xml $SUBDIR
+cp mib_rev3b_v236_ipc2581.xml $SUBDIR
 #
 cp README $SUBDIR
 #
