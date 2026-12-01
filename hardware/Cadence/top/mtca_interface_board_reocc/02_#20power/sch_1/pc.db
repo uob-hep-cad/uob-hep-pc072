@@ -1,4 +1,4 @@
--- pcdb file, Rev:1.0 written by Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024 on Mon Feb 24 15:16:14 2025
+-- pcdb file, Rev:1.0 written by Allegro Design Entry HDL 24.1 P001 (4234998) 9/4/2024 on Tue Dec  1 12:05:14 2026
 #CELL
   discrete r *
   page1_108p
@@ -95,18 +95,12 @@
 #CELL
   cnpassive rsmd0603 *
   page1_i148
-#CELL
-  discrete r *
-  page1_i154
 #ISCELL
   mtca_interface_board gnd *
   page1_i155
 #ISCELL
   mtca_interface_board gnd *
   page1_i158
-#CELL
-  discrete r *
-  page1_i159
 #ISCELL
   standard ctap *
   page1_i160
@@ -224,6 +218,12 @@
 #ISCELL
   mtca_interface_board vcc_bar *
   page1_i211
+#CELL
+  cnpassive rsmd0402 *
+  page1_i213
+#CELL
+  discrete r *
+  page1_i214
 #ISCELL
   bris_cds_standard a3-2000 *
   *

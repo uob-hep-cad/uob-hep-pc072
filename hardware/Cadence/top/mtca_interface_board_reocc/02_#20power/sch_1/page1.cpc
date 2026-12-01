@@ -94,18 +94,12 @@
 #CELL
   cnpassive rsmd0603 *
   page1_i148
-#CELL
-  discrete r *
-  page1_i154
 #ISCELL
   mtca_interface_board gnd *
   page1_i155
 #ISCELL
   mtca_interface_board gnd *
   page1_i158
-#CELL
-  discrete r *
-  page1_i159
 #ISCELL
   standard ctap *
   page1_i160
@@ -223,3 +217,9 @@
 #ISCELL
   mtca_interface_board vcc_bar *
   page1_i211
+#CELL
+  cnpassive rsmd0402 *
+  page1_i213
+#CELL
+  discrete r *
+  page1_i214
